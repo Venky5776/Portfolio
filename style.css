@@ -1,0 +1,172 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: rgb(255, 255, 255);
+  background-image: url('https://t4.ftcdn.net/jpg/03/08/69/75/360_F_308697506_9dsBYHXm9FwuW0qcEqimAEXUvzTwfzwe.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px 20px;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #eee;
+}
+
+#typing::after {
+  content: '|';
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  50.01%,
+  100% {
+    opacity: 0;
+  }
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+nav a {
+  color: cyan;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.section {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(0, 0, 0, 0.65);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+  color: #00f2ff;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  border-left: 4px solid #00f2ff;
+  padding-left: 10px;
+}
+
+ul li {
+  margin: 6px 0;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border: 1px solid #00f2ff44;
+  border-radius: 12px;
+  transition: transform 0.3s, background 0.3s;
+  font-size: 0.95rem;
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000000cc;
+  margin-top: 40px;
+  color: #ddd;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+a {
+  color: #00eaff;
+}
+h3 {
+  color: palevioletred;
+}
+ 
+.Certificate {
+  height: 250px;
+  border-radius: 10px;
+}
+
+.divser {
+    background-color: #f3ffeb;
+    border-radius: 10px;
+}
+
+
+.Certificates {
+  height: 400px;  
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px;
+  
+}
+
+
+.Certificates::-webkit-scrollbar {
+  display: none;
+}
+
+.Internship {
+  align-items: center;
+}
+.Intern {
+  height: 250px;
+  border-radius: 10px;
+  align-items: center;
+  margin-left: 350px;
+}
